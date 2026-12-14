@@ -1,3 +1,5 @@
+![Profile Banner](./banner.png)
+
 # Hey, I'm Jake — otherwise known as Krow.
 
 **Independent developer · Digital tinkerer · Linux enthusiast**
