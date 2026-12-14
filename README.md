@@ -1,4 +1,4 @@
-![Profile Banner](./banner.png)
+![Profile Banner](./banner.jpg)
 
 # Hey, I'm Jake — otherwise known as Krow.
 
